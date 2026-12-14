@@ -1,82 +1,113 @@
-# 用法与最小对比
+# Pattern uses and close contrasts
 
-先读想表达的意思，再看管着下一段的词。以下是讲解示范，独立测试要换情境。每一行的最后一栏都是单独一轮的口头或书面任务，可以在以后的课上用英语提出。不要在同一轮先展示示范再把复述算作独立输出。
+Start with the intended meaning. Then find the word or whole phrase that controls the next form. These examples are for teaching. Use a fresh situation for independent testing. Each task in the last column is a separate spoken or written turn that can be presented in English in a later lesson. Repetition immediately after a model counts as guided practice.
 
-## Level 1 · 同一事件，换一个问题
+## Level 1 · One event, different questions
 
-| ID | 例句 | 为什么 | 迁移任务 |
+| ID | Example | Why it works | Transfer task |
 | --- | --- | --- | --- |
-| A1 | I spent two hours looking for my keys. | looking 交代两小时里我做的事。可能还没找到。这里说时间花在哪，spend time to look 不自然。 | 昨晚找房找了四小时，至今没找到。用 spend 说。 |
-| A2 | It took me two hours to find my keys. | to find 交代哪件事耗了两小时。这里 find 带有找到的结果，换成 look for 会丢失这个信息。 | 说你花了十分钟才把门打开。 |
-| A3 | I have time to read. I set aside time to read. | 前句有空，后句特意留了时间。两句都没有说实际读了多久。 | 原本周末有空，现在决定专门留出一个早晨来画画。说出这个安排。 |
-| A4 | I spent an hour walking around the city to clear my head. | walking 回答“在做什么”，to clear 回答“为了什么”。去掉目的仍有完整事件。单看 to 不能判断目的。 | 为省钱花了半小时比价，把活动和目的放在一句里。 |
-| A5 | I persuaded Jo to stay. I called Jo to persuade her to stay. | 前句说劝成了。后句中 to persuade 是我打电话的目的，to stay 说的是 Jo 留下，劝成与否未知。 | 同事同意推迟会议了。说你是怎么说服她的。 |
-| A6 | We persuaded Ben into joining the choir. We persuaded Ben to join the choir. | 两句都说劝成了。第一句有 into，后接活动，常用于对方本没打算做的事。去掉 into 要换回 to join。 | 朋友本来不打算露营。用 into 说你劝动了他。 |
+| A1 | I spent two hours looking for my keys. | *Looking* says what I did during those two hours. The keys may still be missing. Use *spend time looking* to say how the time was spent. | You spent four hours looking for a place to live last night and still haven’t found one. Describe the time using *spend*. |
+| A2 | It took me two hours to find my keys. | *To find* says which task took two hours. *Find* gives the result. *Look for* leaves the result open. | Say it took you ten minutes to get the door open. |
+| A3 | I have time to read. I set aside time to read. | The first means I have time available. The second means I deliberately reserved some. Both leave the actual reading time open. | Your weekend was free, and now you’ve decided to reserve a morning for painting. Describe the arrangement. |
+| A4 | I spent an hour walking around the city to clear my head. | *Walking* says what I did. *To clear my head* says why. The walking is a complete event on its own. Look at the whole sentence to decide whether *to* expresses a purpose. | You compared prices for half an hour to save money. Put the activity and purpose in one sentence. |
+| A5 | I persuaded Jo to stay. I called Jo to persuade her to stay. | In the first sentence, Jo agreed to stay. In the second, *to persuade* gives my purpose for calling, and *to stay* names what I wanted Jo to do. The outcome is open. | Your colleague agreed to postpone a meeting. Say how you persuaded her. |
+| A6 | We persuaded Ben into joining the choir. We persuaded Ben to join the choir. | Both say the persuasion succeeded. *Into* takes an activity in the *-ing* form, often one the person hadn’t planned to do. Without *into*, the pattern uses *to join*. | Your friend wasn’t planning to go camping. Use *into* to say you persuaded him. |
 
-**看清每一层** · I spent an hour **trying** **to persuade** Leo **to stay**.
+**Follow each layer** · I spent an hour **trying** **to persuade** Leo **to stay**.
 
 - What filled the hour? **Trying.** → spend an hour doing.
 - What did I try to do? **Persuade Leo.** → try to do.
 - Who would stay? **Leo.** → persuade someone to do.
 - Did he stay? **We don’t know.** I tried. Compare **I persuaded Leo to stay.** He agreed.
 
-## Level 2 · 前一个动词允许什么
+## Level 2 · The form after the first verb
 
-| ID | 例句 | 为什么 | 迁移任务 |
+| ID | Example | Why it works | Transfer task |
 | --- | --- | --- | --- |
-| B1 | We decided to move. We plan to leave in May. | 在这个意思下直接接动作，用 decide/plan to do。语义有帮助，具体搭配仍要记。 | 说一个你上周做出的决定。 |
-| B2 | I enjoy painting. I finished painting the door. | enjoy 和 finish 直接接活动时都用 -ing。一个讲喜好，一个讲结束。 | 用 finish 说你今天刚做完的事。 |
-| B3 | We’re considering moving next year. We want to avoid paying double rent. | 两件事都还没发生，consider 和 avoid 仍然接 -ing。换成 plan 就是 plan to move。 | 正考虑明年换工作，还没做决定。用 consider 说。 |
-| B4 | I want to call. I want him to call. | 第一通电话由我打，第二句希望他打。him 放在 want 和 to call 之间。 | 希望快递员到楼下时给你打电话。 |
-| B5 | I suggested leaving early. I suggested that Max leave early. | 可直接提做法，也可用从句点名。第二句也可说 that Max should leave early。通常不用 suggest Max to leave。 | 同事提议先试用一周，行动人是整个小组。 |
-| B6 | They allow camping here. They allow guests to camp here. | 直接接允许的活动用 -ing。说允许谁做时用人 + to do。 | 把“馆内允许拍照”改说成“馆方允许游客拍照”。 |
+| B1 | We decided to move. We plan to leave in May. | For these meanings, a direct action after *decide* or *plan* takes *to do*. The meaning is a clue, and the specific patterns are worth learning. | Talk about a decision you made last week. |
+| B2 | I enjoy painting. I finished painting the door. | *Enjoy* and *finish* both take the *-ing* form when the activity directly follows them. One expresses liking the activity, and the other marks its completion. | Use *finish* to describe something you completed today. |
+| B3 | We’re considering moving next year. We want to avoid paying double rent. | Both actions are still in the future, and *consider* and *avoid* take the *-ing* form here. With *plan*, use *plan to move*. | You’re thinking about changing jobs next year and haven’t decided yet. Use *consider*. |
+| B4 | I want to call. I want him to call. | In the first sentence, I would make the call. In the second, I want him to make it. *Him* goes between *want* and *to call*. | You want the delivery driver to call you when they arrive downstairs. |
+| B5 | I suggested leaving early. I suggested that Max leave early. | You can suggest an action directly or use a clause to name who would do it. *That Max should leave early* also works. *Suggest Max to leave* is usually unnatural. | Your colleague proposed a one-week trial. The whole group would take part. |
+| B6 | They allow camping here. They allow guests to camp here. | Use the *-ing* form when the permitted activity directly follows *allow*. Use a person plus *to do* to say who has permission. | Rewrite “The museum allows photography” so it says what the museum allows visitors to do. |
 
-## Level 3 · 先找介词，再接活动
+## Level 3 · Preposition followed by an activity
 
-| ID | 例句 | 为什么 | 迁移任务 |
+| ID | Example | Why it works | Transfer task |
 | --- | --- | --- | --- |
-| C1 | I’m thinking of selling my car. I’m thinking about selling it. | 表示考虑打算时两种都可以。介词由 think 的这个意思带出，之后用 selling。 | 问朋友是否考虑搬去别的城市。 |
-| C2 | I’m afraid of getting lost. I’m tired of getting lost. | afraid 和 tired 在这两个框架里都跟 of。后面说的是害怕或厌倦的经历。afraid to ask 也自然，可表示害怕得不敢问。 | 说你厌倦了每天找车位。 |
-| C3 | She’s interested in learning to code. She succeeded in building an app. | in 前面决定意思。learning 后面还能接 to code，因为内层是 learn to do。兴趣不保证成功。 | 用 succeed 说经过多次尝试终于修好了车。 |
-| C4 | He’s good at finding deals. He insists on paying in cash. | 先记 good at 和 insist on。两处都接 -ing，不能从 doing 本身猜出介词。 | 用 insist 说朋友坚持自己做饭。 |
-| C5 | I thanked Kim for waiting. I apologized for keeping her waiting. | for 交代理由。前句是 Kim 在等，后句是我让她等。 | 因为对方帮你改了简历，向对方道谢。 |
-| C6 | We saved money by cooking at home. We saved money without cutting back on fruit. | by 说用了什么办法，without 说没做什么。对比 We cooked at home to save money，to 引出目的。 | 不查词典就读完了一篇文章。 |
+| C1 | I’m thinking of selling my car. I’m thinking about selling it. | Both patterns work when considering a plan. This sense of *think* takes *of* or *about*, followed by *selling*. | Ask a friend if they’re considering moving to another city. |
+| C2 | I’m afraid of getting lost. I’m tired of getting lost. | These patterns use *afraid of* and *tired of* before the feared or unwelcome experience. *Afraid to ask* also works and can mean that fear makes you hesitate to ask. | Say you’re tired of looking for a parking spot every day. |
+| C3 | She’s interested in learning to code. She succeeded in building an app. | *Interested in* and *succeeded in* lead to different meanings. *Learning* can itself take *to code* because the inner pattern is *learn to do*. Interest alone leaves success open. | Use *succeed* to say you finally fixed the car after several attempts. |
+| C4 | He’s good at finding deals. He insists on paying in cash. | Learn *good at* and *insist on* as phrases. Both take the *-ing* form, and the earlier words tell you which preposition to use. | Use *insist* to say your friend is determined to do the cooking themselves. |
+| C5 | I thanked Kim for waiting. I apologized for keeping her waiting. | *For* gives the reason. In the first sentence, Kim waited. In the second, I kept her waiting. | Thank someone for helping you edit your résumé. |
+| C6 | We saved money by cooking at home. We saved money without cutting back on fruit. | *By* gives the method. *Without* identifies an action that didn’t happen. In *We cooked at home to save money*, *to save* gives the purpose. | Say you finished an article without looking up any words in a dictionary. |
 
-**拆开查错** · 对于 *I’m interested to learning more*，先找 interested in + 话题，再把话题换成 learning more。对于 *I’m interested in learn more*，in 已经对了，只修后半。另有 I’d be interested to hear your views 这样的自然表达，别把所有 interested to 都判错。
+**Check each part of the phrase** · For *I’m interested to learning more*, first find *interested in* plus a topic, then use *learning more* as that topic. In *I’m interested in learn more*, *in* is already correct, so fix the form that follows it. *I’d be interested to hear your views* is also natural in a different pattern.
 
-## Level 4 · 两种 to 和名词、形容词搭配
+## Level 4 · Two kinds of *to* and patterns with nouns and adjectives
 
-| ID | 例句 | 为什么 | 迁移任务 |
+| ID | Example | Why it works | Transfer task |
 | --- | --- | --- | --- |
-| D1 | I look forward to seeing you. I hope to see you. | look forward to the visit 保留原义，to 是介词。hope to see 里的 to 标记不定式。两句都可以指明天。 | 用 look forward 结束一封约好下周见面的邮件。 |
-| D2 | I used to work nights. I’m used to working nights. I’m getting used to working nights. | 过去的习惯、现在已经习惯、正在适应。先听 be 或 get，再看 to。 | 早起一开始很难，现在慢慢适应了。 |
-| D3 | That’s a good way of saving water. That’s a good way to save water. | 说办法时两个结构都自然。of 是介词，to 后用原形。不要硬造语义差别。 | 用两种方式说骑车是省钱的好办法，每轮只说一种。 |
-| D4 | I had difficulty (in) finding the file. I found it difficult to locate the file. | difficulty 后 in 可以省，省后仍用 -ing。换成形容词 difficult，这个框架接 to do。 | 用 difficulty 说在电话里听不懂人名。 |
-| D5 | This brush is for cleaning bottles. I used it to clean a vase. | for cleaning 解释常规用途，to clean 解释这次拿它做什么。工具也能用 designed to clean 描述，要看措辞。 | 这把刷子原本用来洗杯子，今天用它刷了鞋。 |
-| D6 | Finding a seat was hard. It was hard to find a seat. | 第一句把活动放句首当话题。第二句先评价，再说明哪件事难。To find a seat was hard 也能成句。 | 把“每天练习很有帮助”换一种句首结构。 |
+| D1 | I look forward to seeing you. I hope to see you. | *Look forward to the visit* keeps the same sense of *look forward*. Here *to* is a preposition. In *hope to see*, *to* marks the infinitive. Either sentence could refer to tomorrow. | End an email about meeting next week using *look forward*. |
+| D2 | I used to work nights. I’m used to working nights. I’m getting used to working nights. | The three forms express a past habit, being accustomed to something, and the process of adjusting. Listen for *be* or *get*, then look at what follows *to*. | Getting up early was difficult at first, and now you’re gradually getting used to it. |
+| D3 | That’s a good way of saving water. That’s a good way to save water. | Both patterns naturally describe a method. *Of* is a preposition. The infinitive uses *to* and the base form. The meaning can stay the same. | In separate turns, use the two patterns to say cycling is a good way to save money. |
+| D4 | I had difficulty (in) finding the file. I found it difficult to locate the file. | *In* is optional after *difficulty*. *Finding* keeps its *-ing* form either way. The pattern with the adjective *difficult* uses *to do* here. | Use *difficulty* to say you had trouble making out people’s names on the phone. |
+| D5 | This brush is for cleaning bottles. I used it to clean a vase. | *For cleaning* explains the usual function. *To clean* explains why I used the brush on that occasion. A phrase like *designed to clean* can also describe a tool’s function. | The brush was originally for washing cups. Today you used it on your shoes. |
+| D6 | Finding a seat was hard. It was hard to find a seat. | The first puts the activity first as the topic. The second makes an evaluation and then names the activity. *To find a seat was hard* can also form a sentence. | Rephrase “Practicing every day is helpful” with a different kind of sentence opening. |
 
-**替换测试的边界** · I want coffee 和 I want to rest 都成立。前一句没有保留 to，不能据此推导出 want to resting。检验的是整个短语能否在原义下保留介词，如 look forward **to** it。
+**When noun substitution helps** · Both *I want coffee* and *I want to rest* work. The noun version drops *to*, so it gives no support for *want to resting*. Check whether the same phrase can keep the preposition with the same meaning, as in *look forward **to** it*.
 
-## Level 5 · 换形式，事件变了吗
+## Level 5 · When changing the form changes what happened
 
-| ID | 例句 | 为什么 | 迁移任务 |
+| ID | Example | Why it works | Transfer task |
 | --- | --- | --- | --- |
-| E1 | I stopped checking my phone. I stopped to check my phone. | 第一句停止看手机。第二句暂停别的事，目的是看手机。 | 跑步途中停下来系鞋带。 |
-| E2 | I remember locking the door. I remembered to lock the door. | 前句脑中有上锁的画面，后句没忘执行任务。两句都可以说门已锁。 | 描述仍清楚记得第一次坐飞机的情景。 |
-| E3 | I tried opening the window. I tried to open the window. | 前句把开窗当作解决问题的办法，后句强调打开窗户的努力。单凭 tried to 不能断定失败。 | 屋里很闷，开过窗试了试，没用。 |
-| E4 | Moving means paying more rent. I meant to pay yesterday. | means 表示搬家带来的后果，meant to 表示我的打算。 | 说接受这份工作就意味着每周出差。 |
-| E5 | He went on answering questions. He went on to explain the budget. | 原来就在答疑，继续答疑。后句转入解释预算这个新步骤。 | 讲完背景后，发言人接着介绍新计划。 |
-| E6 | I regret sending that email. We regret to inform you that the trip is canceled. | 对发过邮件感到后悔。后句是正式通知坏消息的惯用开头，不能给所有将来动作套 regret to。 | 用正式口吻通知客人预订被取消。 |
+| E1 | I stopped checking my phone. I stopped to check my phone. | In the first sentence, checking the phone stopped. In the second, I paused another activity in order to check it. | You stopped partway through a run to tie your shoelaces. |
+| E2 | I remember locking the door. I remembered to lock the door. | In the first, I recall locking it. In the second, I remembered the task and did it. Both can describe a door that was locked. | Say you still vividly remember your first flight. |
+| E3 | I tried opening the window. I tried to open the window. | The first treats opening the window as a possible solution. The second focuses on the effort to open it. *Tried to* leaves the outcome open. | The room was stuffy. You opened the window to see if it would help, and it made no difference. |
+| E4 | Moving means paying more rent. I meant to pay yesterday. | The first *means* tells you what moving involves. *Meant to* expresses my intention. | Say that taking the job would involve traveling every week. |
+| E5 | He went on answering questions. He went on to explain the budget. | In the first, he kept answering questions. In the second, explaining the budget was a new step. | After giving the background, the speaker moved on to present the new plan. |
+| E6 | I regret sending that email. We regret to inform you that the trip is canceled. | The first expresses regret about an email already sent. The second uses a conventional opening for formally delivering bad news. Its use is limited to patterns such as *regret to inform* or *regret to say*. | Formally tell a guest that their booking has been canceled. |
 
-## Level 6 · 不强行二选一
+## Level 6 · Alternatives and other verb forms
 
-| ID | 例句 | 为什么 | 迁移任务 |
+| ID | Example | Why it works | Transfer task |
 | --- | --- | --- | --- |
-| F1 | It started raining. It started to rain. | 在这个普通天气场景两者都行。无须猜测哪场雨持续更久。 | 说听到玩笑后大家开始笑。 |
-| F2 | I like cooking. I like to cook on Sundays. I’d like to cook tonight. | 前两句都能谈喜好，第二句可突出习惯，差别常很小。第三句说这次想做什么。 | 在朋友家主动表示今晚想做饭。 |
-| F3 | They made us wait. We were made to wait. | 主动 make + 人 + 原形，换成被动时恢复 to。不要照搬 persuade。 | 把“教练让我们再跑一圈”改成以 we 开头的被动句。 |
-| F4 | I saw Ava cross the street. I saw Ava crossing the street. | 原形把过街看作完整事件，-ing 聚焦看到的片段，后者没有说她没过完。 | 车开过时你瞥见有人正在遛狗。 |
-| F5 | I need to wash the car. The car needs washing. The car needs to be washed. | 我来洗，车被洗。后两种都能表达被动意义，washing 本身没有说谁来洗。 | 把“我得修一下这把椅子”改成以椅子为主语。 |
-| F6 | I decided not to enter. I avoided being seen. I hoped to be invited. | 否定放在要否定的动作前。avoid 后用 -ing，hope 后用 to do。被看见、被邀请由内层 be + 过去分词表达。 | 说你希望被选中参加下一轮。 |
+| F1 | It started raining. It started to rain. | Both are natural in this everyday weather example and leave the length of the rain open. | Say everyone began laughing after hearing the joke. |
+| F2 | I like cooking. I like to cook on Sundays. I’d like to cook tonight. | The first two can express a preference, and the second can emphasize a habit. The difference is often small. The third says what I want to do on this occasion. | You’re at a friend’s home. Offer to cook tonight. |
+| F3 | They made us wait. We were made to wait. | Active *make* takes a person and the base form. In the passive, use *to wait*. Compare *persuade*, which takes *to* in the active. | Rewrite “The coach made us run another lap” in the passive, starting with *We*. |
+| F4 | I saw Ava cross the street. I saw Ava crossing the street. | The base form presents the crossing as a whole event. The *-ing* form focuses on the part in view and leaves open whether she finished crossing. | From a passing car, you caught a glimpse of someone walking a dog. |
+| F5 | I need to wash the car. The car needs washing. The car needs to be washed. | In the first sentence, I do the washing. The last two both say the car receives the action. *Washing* leaves the person who does it open. | Rewrite “I need to fix this chair” with the chair as the subject. |
+| F6 | I decided not to enter. I avoided being seen. I hoped to be invited. | Put *not* before the action it negates. *Avoid* takes an *-ing* form, and *hope* takes an infinitive. The inner *be* plus past participle expresses being seen or invited. | Say you hope to be chosen for the next round. |
 
-**长句训练** · I decided **not to risk** **being late**, so I left early **to catch** the first train. 外层 decide to do，决定不冒险。内层 risk doing，风险是迟到。最后一段解释提前出门的目的。逐层问，最后换成自己的事。
+**Longer sentence practice** · I decided **not to risk** **being late**, so I left early **to catch** the first train. The outer pattern is *decide to do*, here with *not* before the infinitive. The inner pattern is *risk doing*, where the risk is being late. The last phrase gives the purpose for leaving early. Ask about one layer at a time, then have the learner apply the same idea to their own situation.
+
+## Whole expressions with nouns
+
+### T1 · Whose turn?
+
+Learner example — “Everyone takes a turn answering routine emails”
+
+The team shares one job. Each person does it for a while. In **Everyone takes a turn answering routine emails**, *everyone* takes a singular verb, *takes*. The noun *a turn* means one person's share of the job. **Answering routine emails** names the work each person does during that turn. Learn **take a turn doing something** as a whole. The sentence can describe a regular arrangement even if nobody is answering emails right now.
+
+| Keep the job the same | What changes? | Practice in a different situation |
+| --- | --- | --- |
+| Each of us **takes a turn answering** emails. | Look at each person's part. | Your friend has been driving for hours. Offer to do one stretch of the drive using *a turn*. |
+| We **take turns answering** emails. | Look at the group. One person does the job, then another. | Two parents alternate reading bedtime stories. Describe their arrangement. |
+| **It’s my turn to answer** emails. | Identify the person whose turn has come. | Your roommate washed the dishes yesterday. Tell them who is next. |
+
+With plural *turns*, **take turns to answer** and **take turns in answering** also work. In British English you may hear **take it in turns to answer**. A bare gap after *We take turns* cannot distinguish these forms. Accept each natural answer. Use a rewrite about one person if you need evidence for the singular phrase.
+
+**Separate the activity from the reason.** We take turns **answering emails** **to give Mia a break**. Answering emails is the shared job. Giving Mia a break is why we share it. Compare *It’s Mia’s turn to answer emails*, where *to answer* identifies the task. There is no need to supply an invisible *in* to explain *take a turn answering*.
+
+### T2–T7 · Keep the action, change the surrounding words
+
+Use one contrast at a time. Return to the other expressions in later contexts.
+
+| ID | Matched examples | Decisive clue | Transfer task |
+| --- | --- | --- | --- |
+| T2 | I **spent** an hour **checking** the figures. I **wasted** an hour **checking** them. I **took the time to check** them. I **took my time checking** them. | *Wasted* adds a negative judgment. *Took the time* highlights making the effort. *Took my time* means I didn’t hurry. *Take your time to do* also works. Compare *It took me an hour to check them*, which measures the task. | A colleague read every page of your draft despite a busy schedule. Thank them for making time for it. |
+| T3 | I **had time to cook**. I **had a good time cooking**. I **had fun cooking**. I **had a hard time cooking**. | The first says I had time available. The middle two say I enjoyed the activity. The last says it was difficult. *Time* alone gives too little information. | A pottery class was a lot of fun. Tell a friend how much you enjoyed making your first bowl using *time*. |
+| T4 | I **had trouble finding** the address. I **took the trouble to find** the address. | The first describes a problem, like *had difficulty (in) finding* or *had problems finding*. The second gives credit for making an effort. Compare *went to the trouble of finding*. | A neighbor made a special effort to track down your missing parcel. Thank them using *trouble*. |
+| T5 | I **had a chance to meet** the band backstage. I **had a small chance of meeting** the band in the crowd. | The first focuses on the opportunity. *Small* rates the likelihood of a meeting. Neither sentence confirms we met. A chance to win and a chance of winning can overlap. | A draw gives you a one-in-a-thousand possibility of winning a trip. Describe your odds using *chance*. |
+| T6 | I **made an effort to fix** the chair. I **made a point of fixing** it before my guest arrived. I **had a go at fixing** it. | The first stresses effort. The second says I made it a priority. The last is an informal way to say I tried. The first and last leave success open. | You always check the doors before leaving because it matters to you. Start with “I make a point …” and supply the whole ending. |
+| T7 | **There’s no point (in) calling**. **It’s no use calling**. **It’s hard to call from here**. | The first two say calling won’t help. *In* is optional with *no point*. The last says calling is difficult. It may still help. | The ticket office closed for good. Explain why waiting outside won’t help using *no point*. |

@@ -1,85 +1,103 @@
-# 课程安排 · 教学用
+# Course plan for tutors
 
-每个 Mission 是一段训练，可以跨多次学习。一轮只呈现一个问题。每级交错练习，不要求按清单顺序连续刷同一种形式。优先级是未答题、到期复习、待修复项、当前新任务。遇到当天暂时不能再练的用法，保留位置，转到另一组。参照 [用法对比](PATTERN_USES.md) 和 [升级标准](LEVEL_SYSTEM.md)。
+Each mission is a block of practice that can span several sessions. Ask one question per turn. Mix patterns within each level. Begin with the saved unanswered question, then work through due review and open repairs before starting new work. If a use is temporarily ineligible for more practice, save its place and switch groups. See [pattern uses and contrasts](PATTERN_USES.md) and [promotion requirements](LEVEL_SYSTEM.md).
 
-## Level 0 · 定位问题
+Use the [whole expressions with nouns](PATTERN_USES.md#whole-expressions-with-nouns) in short turns at the missions marked T1–T7. Offer fresh practice for each comparison. Carry unfinished practice forward within the usual spacing limits.
 
-下表是教师题本。第一次只发 D01，隐藏答案和考点。若学习者提前看到某道题的答案，用同一目标的新场景替换。题号和实际题干一起保存。前一题刚讲过的结构只算有提示的练习。这里先区分识别、解释、改写和独立表达，不要求事先懂术语。
+## Level 0 · Diagnostic placement
 
-| 题号 | 单轮提示 | 教师判断 |
+Use this table as a tutor question bank. Begin with D01 and keep the answer and target private. If the learner has already seen an answer, use a fresh situation for the same target. Save the item ID with the exact prompt used. If the previous question taught the form, the next attempt counts as guided practice. Check recognition, explanation, rewriting, and independent production without requiring grammar terminology.
+
+| ID | Prompt for one turn | Tutor notes |
 | --- | --- | --- |
-| D01 | We’re considering ___ a smaller apartment next year. (rent / to rent / renting) | B3 · renting。将来的事也可以用 -ing。 |
-| D02 | Fix the sentence using “spent”. “I spent all morning to sort old photos.” | A1 · I spent all morning sorting old photos. 检查能否修复完整搭配。 |
-| D03 | Your sister was unsure about applying. You changed her mind. Complete this sentence with “apply”. “I persuaded my sister ___ for the job.” | A5 · to apply。也接受 into applying，另记 A6。 |
-| D04 | You like the idea of learning Italian. Complete the whole gap using “learn”. “I’m interested ___ Italian.” | C3 · in learning。分别检查介词和动词。 |
+| D01 | We’re considering ___ a smaller apartment next year. (rent / to rent / renting) | B3 · *renting*. The *-ing* form can refer to a future action. |
+| D02 | Fix the sentence using “spent”. “I spent all morning to sort old photos.” | A1 · I spent all morning sorting old photos. Check whether the learner can repair the whole pattern. |
+| D03 | Your sister was unsure about applying. You changed her mind. Complete this sentence with “apply”. “I persuaded my sister ___ for the job.” | A5 · *to apply*. Also accept *into applying* and record it separately as A6. |
+| D04 | You like the idea of learning Italian. Complete the whole gap using “learn”. “I’m interested ___ Italian.” | C3 · *in learning*. Check the preposition and verb form separately. |
 | D05 | Rewrite “I needed 20 minutes to fix the lock.” Start with “It took …”. | A2 · It took me 20 minutes to fix the lock. |
-| D06 | Your friend is coming on Friday. Complete “I’m looking forward to ___ you.” (see / seeing) | D1 · seeing。日后另测为什么保留 to。 |
-| D07 | “We stopped to take a photo.” What was the purpose of the stop? | E1 · 为了拍照。没有说停止拍照，也没有交代此前一定在开车。 |
-| D08 | In “I’m thinking of joining a gym”, why does “join” end in -ing? | C1 · 识别 think of 中的介词及后接活动。只说“正在进行”不足。 |
-| D09 | A friend asks why you got up early today. Answer in one sentence about your own plans. | A4 · 留意能否自发说明目的。because 或 so that 等自然回答都接受，未出现的目的不定式另测。 |
-| D10 | “I tried calling the store, but nobody answered.” Did I make a call? | E3 · 是。电话无人接，拨打本身已试过。 |
+| D06 | Your friend is coming on Friday. Complete “I’m looking forward to ___ you.” (see / seeing) | D1 · *seeing*. Check later why *to* stays in the phrase. |
+| D07 | “We stopped to take a photo.” What was the purpose of the stop? | E1 · To take a photo. What they were doing beforehand is open. |
+| D08 | In “I’m thinking of joining a gym”, why does “join” end in -ing? | C1 · Identify *of* in *think of* and the activity that follows it. “It’s happening now” alone gives too little evidence. |
+| D09 | A friend asks why you got up early today. Answer in one sentence about your own plans. | A4 · Check for an independently expressed purpose. Accept natural answers with *because* or *so that*. Test the purpose infinitive later if the learner used a different form. |
+| D10 | “I tried calling the store, but nobody answered.” Did I make a call? | E3 · Yes. The speaker made the call and got no answer. |
 
-D01–D04 看基本搭配，D05–D08 看结构和含义，D09–D10 看自由表达和推断。每题完成或明确跳过后，汇总已展示能力、未测能力和最先要修复的用法。进入 Level 1。A1/A2 不稳先做 1.1，A5 不稳而时间结构稳定先做 1.2，都稳定则先做 1.3，再补缺失证据。其他弱项按所属级别优先安排。诊断不给整级免考。
+D01–D04 assess basic patterns, D05–D08 assess structure and meaning, and D09–D10 assess free expression and inference. After each item has a result or explicit skip, summarize demonstrated skills, skills awaiting assessment, and the first uses to repair. Move to Level 1. If A1 or A2 is unstable, start with 1.1. If the time patterns are stable and A5 is unstable, start with 1.2. If both areas are stable, start with 1.3 and fill the evidence gaps afterward. Prioritize other weak uses at their own levels. Every level still requires its promotion evidence.
 
-## Level 1 · 时间、行动人和目的
+## Level 1 · Time, who acts, and purpose
 
-- **1.1 时间花在哪** · A1、A2、A3。用一次修自行车的经历分别说“修了两小时”“花两小时才修好”“明天留两小时修”。先填词，再改主语，最后去掉句架。检查是否从 spent two hours fixing 过度推断一定修好。
-- **1.2 谁做下一件事** · A5–A6。先分清谁劝、谁行动。把 persuade someone to do 换成带 into 的表达，再和没说服成功的 tried to persuade 对照。练否定 persuade someone not to do。
-- **1.3 同句里的多个动作** · A4，回收 A1、A5。先找到已经成立的事件，再补目的。对比打电话想劝人和已经劝成。最后做下面的阅读与个人表达。
+- **1.1 How you spent the time** · A1, A2, A3. Use the same bicycle repair to describe working on it for two hours, taking two hours to fix it, and setting aside two hours tomorrow to fix it. Start with a gap, change the subject, then remove the sentence frame. Check whether the learner assumes that *spent two hours fixing* guarantees the repair was finished.
+  - **T2–T3** · Keep the same task while changing the time expression. Contrast using time with taking the time to do something. Later compare having a free hour with having a good or hard time. Ask which speaker found the task difficult.
+- **1.2 Who does the next action** · A5–A6. Identify who persuades and who acts. Rephrase *persuade someone to do* with *into*, then compare with an unsuccessful attempt expressed using *tried to persuade*. Practice the negative *persuade someone not to do*.
+- **1.3 Several actions in one sentence** · A4, with A1 and A5 recycled. Find the event that took place, then add the purpose. Compare calling with the aim of persuading someone and successfully persuading them. Finish with the reading and personal response below.
+  - **T1** · Start with one person's share of a job. Ask for the activity in “Each volunteer takes a turn ___ visitors. (greet)”. Model the singular phrase after the attempt. In a separate turn, shift to the group's arrangement or identify who is next. Accept the plural alternatives in T1. Revisit the remaining viewpoint in a later session.
 
-### 首篇阅读 · A weekend ride
+### First reading · A weekend ride
 
 On Thursday, I called Noor to invite her on a bike ride. She liked the idea, but her bike had a flat tire. I spent an hour looking for a repair shop that was still open. In the end, my neighbor lent me a pump and showed me what to do. It took us fifteen minutes to fix the tire. Noor still worried about the hills, so I showed her a route by the river. That persuaded her to come along. We set aside Saturday morning to explore the new path.
 
-只在对应轮次发一个问题，引用相关句。读过材料后再答。
+After the learner has read the passage, ask one question per turn and quote the relevant line.
 
-1. “I called Noor to invite her …” Why did I call? （邀请她骑车，尚不知结果。）
-2. “I spent an hour looking …” Did I spend that hour fixing the tire? （找店。修车用了十五分钟。）
-3. “That persuaded her to come along.” Who agreed to join the ride? （Noor。）
-4. Personal turn · Tell me about something you spent time doing last weekend. （独立活动内容，给出了 spent，属于有框架产出。之后换情境撤掉提示。）
+1. “I called Noor to invite her …” Why did I call? (To invite Noor on a bike ride. The outcome is still open at this point.)
+2. “I spent an hour looking …” Did I spend that hour fixing the tire? (The hour went into looking for a shop. The repair took fifteen minutes.)
+3. “That persuaded her to come along.” Who agreed to join the ride? (Noor.)
+4. Personal turn · Tell me about something you spent time doing last weekend. (The learner chooses the activity. Since the prompt supplies *spent*, record framed production. Remove the hint later in a new situation.)
 
-## Level 2 · 动词决定的搭配
+### Later reading for 1.3 · The club picnic
 
-- **2.1 同一个周末计划** · B1、B2、B3。先考虑、再决定、最后享受活动。固定同一个动作，只换 consider、decide、enjoy。让学习者解释为什么事件时间不能单独决定形式。
-- **2.2 谁负责打电话** · B4、B6。切换自己做、希望别人做、允许某种活动、允许某人做。把规定从告示改写成给访客的口头说明。
-- **2.3 提建议** · B5。读一次出行讨论，分清提议人和行动人。给朋友写一条有明确行动人的建议，再把建议简化成一句做法。混入 avoid、finish，纠正按中文“建议某人做”直译的错误。
+Use on a later visit to T1, after any due blind retrieval. Treat the text and its rewrite as supported practice. Spread the turns across sessions if needed.
 
-## Level 3 · 介词从哪里来
+Our cycling club holds a picnic every June. We take turns running the drinks stand to give everyone a chance to ride. Last year I took a turn pouring juice while Sam went out with the first group. When he came back, he said, “It’s my turn to pour the juice. Go and get your bike.” I stayed for another ten minutes because a family needed help with a flat tire. By the time I left, Sam had already served half the club.
 
-- **3.1 想法、担忧和兴趣** · C1、C2、C3。同一件搬家的事，换 think、afraid、interested。分开遮住介词、动词形式和整个词组。学生必须有一次自己补出 of 和一次补出 in。
-- **3.2 本领和坚持** · C4，复现 C3。读一段同事介绍，找出他擅长什么、坚持用什么方法、最后做成了什么。让学习者用自己熟悉的工作场景重述。
-- **3.3 原因、方法和省略的动作** · C5–C6。一封感谢信和一条致歉消息，检查是谁做了什么。对同一结果轮流追问 How? 和 Why? 引出 by doing 与 to do。
+1. “I took a turn pouring juice …” What job did the writer do?
+2. “We take turns running the drinks stand to give everyone a chance to ride.” Why do they share the job?
+3. “It’s my turn to pour the juice.” Who is taking over?
+4. Rewrite “We take turns running the drinks stand” starting with “Each of us takes a turn …”.
 
-## Level 4 · 看到 to 先看左边
+## Level 2 · Patterns controlled by verbs
 
-- **4.1 期待与习惯** · D1–D2。用 the trip、it 或 night shifts 检验原来的短语能否保留 to。读一封新员工邮件，区分过去的作息、目前适应程度和期待的事。
-- **4.2 同义改写** · D3–D4。给出省钱的方法和实行中的困难。接受两种 way 和有无 in 的 difficulty，再改成 difficult。解释什么变了、什么没变。
-- **4.3 物品用途和活动评价** · D5–D6。介绍一件常用工具，再讲今天临时拿它做什么。最后分别以活动和 It 为开头评价这件事。
+- **2.1 One weekend plan** · B1, B2, B3. Consider an activity, decide to do it, and enjoy it. Keep the activity the same while switching among *consider*, *decide*, and *enjoy*. Ask why the timing of the action alone cannot determine the form.
+- **2.2 Who makes the call** · B4, B6. Switch among doing something yourself, wanting someone else to do it, allowing an activity, and allowing a person to do it. Turn a rule on a sign into spoken guidance for visitors.
+- **2.3 Making suggestions** · B5. Read a discussion about a trip and identify who suggests the action and who would carry it out. Write a suggestion to a friend naming the person who would act, then simplify it to a suggestion about what to do. Mix in *avoid* and *finish*, and correct errors caused by transferring the Chinese pattern for suggesting an action to someone.
 
-## Level 5 · 选择形式改变故事
+## Level 3 · Where the preposition comes from
 
-- **5.1 停下来与记得** · E1–E2。读一段赶车经历。每轮只问一件事，例如停下了什么、记忆里有什么、任务有没有做。用一条新线索改变答案。
-- **5.2 努力、办法和意图** · E3–E4。围绕网络断线，先说目标，再说试过的办法。另用通勤讲清个人打算和选择带来的结果。区分明确事实和可能推断。
-- **5.3 顺序和语气** · E5–E6。读一段会议纪要，区分继续讲和转向新议题。把后悔发错文件的私聊改为正式通知，注意两句所说的事情也变了。
+- **3.1 Ideas, worries, and interests** · C1, C2, C3. Use the same move with *think*, *afraid*, and *interested*. In separate turns, hide the preposition, the verb form, and the whole phrase. The learner must independently supply *of* once and *in* once.
+  - **T6** · Contrast effort with making something a priority. Cover the whole ending after *make a point*. Later switch to an informal attempt with *have a go*. Check the preposition and following form separately.
+- **3.2 Skills and insistence** · C4, with C3 recycled. Read a profile of a colleague. Find what the colleague does well, what method they insist on using, and what they managed to do. Have the learner retell it in a familiar work setting.
+- **3.3 Reasons, methods, and actions left out** · C5–C6. Use a thank-you note and a short apology to check who did what. Ask “How?” and “Why?” in separate turns about the same result to elicit *by doing* and *to do*.
 
-## Level 6 · 多种自然答案和其他形式
+## Level 4 · What comes before *to*
 
-- **6.1 可以都对** · F1–F2。比较开始下雨、喜欢做饭和今晚想做饭。先找可互换的普通情境，再指出哪些改写会改变意图。
-- **6.2 还可能是原形** · F3–F4。通过目击短文区分看完全程和碰巧看到一幕。改写主动与被动 make，和 persuade 区分。
-- **6.3 谁接受动作** · F5–F6。写一张维修清单，先说谁要做，再说东西需要怎样处理。拆解含否定、被动和目的的长句，删一层再加回去。
+- **4.1 Anticipation and habits** · D1–D2. Try substituting *the trip*, *it*, or *night shifts* to see when the original phrase keeps *to*. Read a new employee’s email and distinguish the person’s former schedule, how well they have adjusted, and what they are looking forward to.
+- **4.2 Rephrasing the same idea** · D3–D4. Give a way to save money and a difficulty in putting it into practice. Accept both patterns with *way* and both versions of *difficulty* with optional *in*. Then rephrase with *difficult* and explain the effect on structure and meaning.
+  - **T4–T5** · Compare experiencing difficulty with making a special effort. Later contrast an opportunity with the odds of success. If both readings fit, ask about the intended meaning in a clearer situation.
+- **4.3 What a tool is for and what an activity is like** · D5–D6. Introduce an everyday tool, then explain what you used it for on one occasion. Describe what the activity is like, first with the activity at the start of the sentence, then with *It* at the start.
+  - **T7** · Change a difficult task into a pointless one. Compare the two ways to say it won’t help.
 
-## Level 7 · 无提示纠错和迁移
+## Level 5 · When the form changes the story
 
-- **7.1 编辑消息** · 提供一段新同事写的消息，混合两处错误和两处正确但看似奇怪的表达。一次处理一处。特别检查 spend、persuade、interested in 与 look forward to。
-- **7.2 两种解读** · 用两段相同开头、结尾不同的故事测试 stop、remember、try。再给出 way 或 start 的可替换情境。要求说明理由，允许指出证据不足。
-- **7.3 自由对话** · 在安排活动、复盘失败、邀请朋友三个情境里撤去中文提示、目标词和选项。隔次改为工作场景，检查同一功能能否回来。
+- **5.1 Stopping and remembering** · E1–E2. Read a short story about rushing to catch transport. Ask one thing per turn, such as what stopped, what the person remembers, or whether they did the task. Change one clue to change the answer.
+- **5.2 Effort, methods, and intentions** · E3–E4. Use an internet outage to talk about the goal and what someone tried as a solution. Use a commute to explain what someone intended and what their choices involved. Distinguish explicit facts from possible inferences.
+- **5.3 Sequence and tone** · E5–E6. Read meeting notes and distinguish continuing a point from shifting to a new topic. Turn a private message about regretting sending the wrong file into a formal notification. Notice how the two messages describe different events.
 
-## Level 8 · 综合与保持
+## Level 6 · Natural alternatives and additional forms
 
-- **8.1 长文** · 150–250 词的故事，同时含时间、目的、他人行动和一次误会。分轮问事实、意图、改变结构后的含义。
-- **8.2 输出** · 用新情境做一次简短的口头式复盘和一封自然的英文消息。先看表达是否完成，再单独追问一个用法。不要强塞全部目标进同一篇文章。
-- **8.3 保持** · 从各级抽取最近最不稳定的真实用法，换场景、换动作人、撤掉提示复测。按升级文件检查清单，完成后按学习次数滚动维护。
+- **6.1 When both forms work** · F1–F2. Compare the start of rain, a liking for cooking, and wanting to cook tonight. Find everyday situations where forms are interchangeable, then identify changes in intention in other rewrites.
+- **6.2 When the base form is an option** · F3–F4. Use an eyewitness account to distinguish seeing a whole action and catching it in progress. Rewrite active and passive sentences with *make*, and compare its pattern with *persuade*.
+- **6.3 Who or what receives the action** · F5–F6. Write a repair list. First say who needs to do the work, then say what needs to be done to each object. Break down a longer sentence with a negative, a passive, and a purpose. Remove one layer, then put it back.
 
-## 每级小测
+## Level 7 · Unprompted correction and transfer
 
-每两段任务之后可安排一次混合小测。包含一道选择或纠错、一道意义判断和一次简短表达，分轮完成。收尾时指出哪条线索可迁移，哪组搭配还需要记。每级最后按 LEVEL_SYSTEM.md 做独立评估，已有合格的评估证据可以沿用。
+- **7.1 Editing a message** · Give a message from a new colleague with two errors and two correct phrases that may look unusual. Handle one at a time. Focus on *spend*, *persuade*, *interested in*, and *look forward to*. Include one natural plural *take turns* variant from T1 among the correct phrases.
+- **7.2 Two readings** · Use two stories with the same opening and different endings to test *stop*, *remember*, and *try*. Then give a situation where the patterns with *way* or *start* are interchangeable. Ask for a reason and accept a well-founded judgment that the story gives too little evidence.
+- **7.3 Free conversation** · Use situations about planning an activity, discussing a failure, and inviting a friend. Remove Chinese cues, target verbs, and answer choices. In a later session, switch to a work situation and see if the learner can express the same intention. In conversation, elicit one person's share of a new job without naming *turn*. Recycle the least secure of T2–T7 in a separate situation. Accept a natural paraphrase and record only the wording used.
+
+## Level 8 · Integration and retention
+
+- **8.1 Longer reading** · Use a 150–250 word story with time, purpose, another person’s action, and a misunderstanding. In separate turns, ask about facts, intentions, and the effect of changing a pattern.
+- **8.2 Production** · In new situations, give a short conversational recap and write a natural English message. First check whether the message accomplishes its goal. Ask about one specific use in a separate turn. Use targets selectively so each task reads naturally.
+- **8.3 Retention** · Sample the least stable uses from across the levels. Change the situation and who acts, then retest without hints. Check the promotion requirements and continue maintenance based on effective sessions.
+
+## Level quizzes
+
+A mixed quiz can follow every two blocks of practice. Across separate turns, include one choice or correction, one question about meaning, and one short production task. Close by identifying one clue the learner can reuse and one pattern they still need to remember. Use [promotion requirements](LEVEL_SYSTEM.md) for the independent assessment at the end of each level and carry over evidence already passed.
