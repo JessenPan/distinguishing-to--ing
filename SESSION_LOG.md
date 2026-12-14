@@ -21,3 +21,20 @@ Complete the sentence using **take**.
 
 Maya is considering ___ a cooking class this spring.
 ```
+
+## 2026-12-14 · Session 2
+
+- Opened at 15:03:16 and closed at 20:55:37 Asia/Shanghai. Thread ID unavailable. Thread title unavailable.
+- Effective study session 2 · Level 0 · Mission D01–D05. Completed the D01 guided repair, D02, D03, the due B3 delayed review, and D04. D05 was attempted and needs a short repair.
+- Independent evidence included a correct D02 correction, correct D03 production, a correct B3 delayed retrieval, and correct D04 production. D05 used `fixing` after `It took me 20 minutes` and was marked incorrect because the target pattern requires `to fix`.
+- No skips, self-reports, reading task, original output, or learner explanation evidence. The learner answered “I spent all morning sorting old photos.”, “to apply”, “moving”, “in learning”, and “It took me 20 minutes fixing the lock”.
+- XP change 45 · total 45 · pending 0. Diagnostic gate 5/10 items with a result. Level 0 continues.
+- B3 *consider doing* passed its delayed review and is next due from effective session 3 in an integrated check. A2 *It took + person + time + to do* has an open repair due from effective session 3.
+
+Exact unfinished checkpoint:
+
+```markdown
+Complete the sentence with the correct form of **paint**.
+
+It took us two hours ___ the kitchen. (paint)
+```

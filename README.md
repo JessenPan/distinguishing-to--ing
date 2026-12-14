@@ -63,6 +63,6 @@ You’ll practice this in Mission 1.3. You’ll also compare phrases like **have
 
 ## Learning progress
 
-2026-12-14 · Level 0 · 1 of 10 diagnostic items scored · 1 completed study session · 0 XP. Resume with the saved D01 follow-up.
+2026-12-14 · Level 0 · 5 of 10 diagnostic items scored · 2 completed study sessions · 45 XP. Resume with the saved D05 repair.
 
 [Learning record](LEARNING_RECORD.md) · [Course plan](COURSE_PLAN.md) · [Levels and review](LEVEL_SYSTEM.md) · [Pattern inventory](PATTERN_INVENTORY.md) · [Pattern uses and contrasts](PATTERN_USES.md) · [Source notes](SOURCE_NOTES.md) · [Session log](SESSION_LOG.md)
