@@ -56,3 +56,21 @@ These seven comparisons are scheduled practice within existing missions. Each ro
 | T7 | 4.3 · D6 | there’s no point (in) doing · it’s no use doing · it’s hard to do | An action that won’t help and a difficult action that might still help. |
 
 For a new expression, check the whole pattern for the intended sense, keep natural alternatives, and test the use in a fresh situation.
+
+## Nested verb patterns
+
+These are scheduled combinations within the 36 groups. The IDs track combinations separately from their parts. See [practice](PATTERN_USES.md#nested-verb-patterns).
+
+| ID | First mission | Parts | Later mission |
+| --- | --- | --- | --- |
+| N1 | 1.1 | A1 + learn to do | 1.3 |
+| N2 | 1.3 | A1 + try to do + A5 | 5.2 |
+| N3 | 2.1 | B2 + learn to do | 3.1 |
+| N4 | 2.2 | B4 + B3 | 2.3 |
+| N5 | 3.1 | C3 + learn to do | 4.1 |
+| N6 | 4.1 | D1 + learn to do | 4.3 |
+| N7 | 5.1 | B1 + E1 | 5.3 |
+| N8 | 5.2 | A1 + E3 | 6.1 |
+| N9 | 5.3 | E6 + put off doing (B3 transfer) | 7.2 |
+| N10 | 6.3 | F6 + risk doing + A4 | 7.1 |
+| N11 | 6.3 | B4 + F6 | 8.2 |

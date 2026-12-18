@@ -31,6 +31,8 @@ Score a full task once, without also scoring its parts. Award each quiz or promo
 
 T1–T7 are scheduled comparisons within the existing missions. Record the exact phrase and sense under its T ID when practiced. Apply the same feedback, spacing and XP rules. Share the encounter cap with the related core use when testing both together. For example, *take a turn doing* alone demonstrates neither *spend time doing* nor a purpose infinitive. Record the latter only if the learner also expresses a purpose. Keep one history for an identical use already tracked under a core ID. The comparisons add no promotion or completion requirements. Record any outstanding transfer practice for later reuse.
 
+N1–N11 are scheduled practice within existing missions. Log the N ID, exact links, meaning, support and next due session. Keep one review history per use and sense. Link the combination to those histories and apply the usual caps to each tested use. Award XP once per task. Preserve correct links when repairing another. Record combined independent production only when both outer and inner choices are supplied independently. Schedule delayed retrieval by the usual intervals even if the later mission is far away. Carry unfinished combinations forward without adding promotion gates.
+
 ## Cross-session analysis
 
 1. Trace each actual miss to its session and item. Match the complete expression, intended sense, error location, direction of the mismatch and task type. Look across different expressions for the same specific choice in comparable situations. Opposite errors alone do not establish one preference. Count a turn recorded in two files only once.

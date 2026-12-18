@@ -24,6 +24,10 @@ Both forms can appear in one sentence. **I spent an hour practicing English to p
 3. **Learn each preposition with its phrase.** Start with **think of** and **be interested in**, then add **moving**. I’m thinking **of moving**, I’m interested **in moving**, and I plan **to move** can all refer to the future. Each phrase takes its own form.
 4. **Ask what changes when the form changes.** **Enjoy cooking** is a conventional pattern. **Stop cooking** and **stop to cook** mean different things. **Start cooking** and **start to cook** both sound natural in many situations. Feedback will help you tell these cases apart.
 
+### When one action contains another
+
+In Mission 1.1 you’ll compare **I spent an hour cooking** with **I spent an hour learning to cook**. The first tells us you cooked. The second tells us what skill you worked on. Ask what filled the hour, then what you learned to do. Later you’ll change one part at a time and use the whole sentence from memory in a new situation. The [11 combinations](PATTERN_INVENTORY.md#nested-verb-patterns) fit into existing missions and keep the 36 core groups unchanged.
+
 ### How mistakes are explained
 
 When an answer needs repair, feedback will first identify the situation and who does each action. It will quote your form, show the smallest complete pattern, and identify the exact part that needs attention. The explanation will then show why that form does not fit the intended meaning, change one nearby detail to show the effect, and give one fresh repair. The original answer and the repair are recorded separately. A possible cause is treated as a hypothesis until your explanation or repeated answers support it.

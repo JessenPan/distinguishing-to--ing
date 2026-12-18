@@ -30,6 +30,10 @@ It took us two hours ___ the kitchen. (paint)
 
 One question per turn. Course documents and study records use English. Simple English by default in lessons. Explain the reason and give one nearby contrast. For an error, identify the intended situation, exact mismatch, error location, meaning effect, nearby contrast, and repair. Separate observed evidence from possible causes. Continue eligible practice after feedback. On request use Chinese explanation. A1–A6, C1–C3 and D1 are initial interests. No attempted error or mastery inferred from the design request or guide examples.
 
+## Nested practice plan
+
+2026-12-18 · Setting only. N1–N11 unattempted. Start N1 at Mission 1.1 or the first eligible mixed block after higher placement. Track the skill complement separately from time spent. Follow COURSE_PLAN.md for remaining introductions and reuse. No evidence, XP or review clock change.
+
 ## Diagnostic and current weaknesses
 
 D01 had an incorrect guided repair followed by a successful independent delayed check. D05 needs a repair. D06–D10 are unattempted. No self-reports of mastery.

@@ -33,3 +33,7 @@ The learner supplied “Everyone takes a turn answering routine emails” on 202
 ## Checking a new example
 
 Save the original sentence and what the speaker meant. Look up the whole pattern for that sense. Record which word controls the next form, which alternatives are available, and what each alternative changes. If a form sounds unnatural only in certain contexts, state which ones. A single dictionary’s silence leaves open whether the form works elsewhere.
+
+## Nested verb patterns · 2026-12-18
+
+Cambridge [Verb patterns](https://dictionary.cambridge.org/grammar/british-grammar/verb-ing) lists *learn* with a to-infinitive and *risk* and *put off* with an -ing form. Cambridge [cooking](https://dictionary.cambridge.org/dictionary/english/cooking) also records a noun for the activity or skill. N1 uses the learner’s sentence with a time reading of *it*. The skill contrast does not rule out nouns as objects of *learn*. Other links reuse the core references above.
