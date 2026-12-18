@@ -30,6 +30,10 @@ When an answer needs repair, feedback will first identify the situation and who 
 
 The course shows you when the meaning gives you a clue and when you need to remember the whole pattern.
 
+### How your mistakes shape later lessons
+
+Every time you say **end the study**, I compare your mistakes with earlier sessions and check where you succeeded on your own. I keep guided practice separate. I’ll tell you which difficulties recur, which are improving and what will change in your next lessons. If the evidence is limited, I’ll plan a fresh check. As you use the pattern independently in new situations, I’ll reduce extra practice and keep the scheduled reviews.
+
 ### What happens during a turn?
 
 **Everyone takes a turn answering routine emails.** Each person does a share of the work. **Answering routine emails** tells us what they do during their turn. Learn **take a turn doing** together.

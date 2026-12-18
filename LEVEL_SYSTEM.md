@@ -31,6 +31,13 @@ Score a full task once, without also scoring its parts. Award each quiz or promo
 
 T1–T7 are scheduled comparisons within the existing missions. Record the exact phrase and sense under its T ID when practiced. Apply the same feedback, spacing and XP rules. Share the encounter cap with the related core use when testing both together. For example, *take a turn doing* alone demonstrates neither *spend time doing* nor a purpose infinitive. Record the latter only if the learner also expresses a purpose. Keep one history for an identical use already tracked under a core ID. The comparisons add no promotion or completion requirements. Record any outstanding transfer practice for later reuse.
 
+## Cross-session analysis
+
+1. Trace each actual miss to its session and item. Match the complete expression, intended sense, error location, direction of the mismatch and task type. Look across different expressions for the same specific choice in comparable situations. Opposite errors alone do not establish one preference. Count a turn recorded in two files only once.
+2. Compare independent misses with correct attempts, including delayed retrieval and transfer. Separate guided repairs from independent attempts. Exclude ambiguous items, valid alternatives, skips, models and unanswered prompts from error counts. Keep the learner's exact words and support level available for later comparison.
+3. Flag an isolated miss for observation. Describe repeated independent mismatches within one session as provisional. Identify a recurring cross-session weakness when comparable independent misses occur in separate sessions. Keep possible causes tentative and note counterexamples. Narrow the finding if errors occur only in a particular task or sense.
+4. For each priority finding record the evidence IDs, current judgment, next teaching change, eligible check and success criterion. At later closes compare fresh results with that criterion. Reduce extra practice after successful independent transfer, retain scheduled checks, and revise the explanation or task if the mismatch persists. Analysis adds no XP, gate evidence or new spacing rules.
+
 ## Review intervals
 
 Count completed sessions with actual learning activity. For an item encountered in effective session S, +1 is due no earlier than session S+1, and +2 is due in session S+2. For example, after a self-report in session 1, retest in session 3 once sessions 1 and 2 have closed. Pauses, settings changes, repeated close commands, and empty sessions leave the count as it is. Keep one review item per use and sense.

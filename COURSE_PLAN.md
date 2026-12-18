@@ -4,6 +4,10 @@ Each mission is a block of practice that can span several sessions. Ask one ques
 
 Use the [whole expressions with nouns](PATTERN_USES.md#whole-expressions-with-nouns) in short turns at the missions marked T1–T7. Offer fresh practice for each comparison. Carry unfinished practice forward within the usual spacing limits.
 
+## Adapting upcoming lessons
+
+Use the live practice plan when selecting eligible examples, readings and production tasks. Preserve the saved prompt, diagnostic sequence, review priorities, spacing caps and required coverage. For a repeated form choice, hold the action constant and change the controlling phrase. For a meaning error, change the situation and ask what happened. For a gap between recognition and production, remove the frame in stages. Test transfer later in an unfamiliar context before giving clues. Record the outcome against the original finding, keeping each use separate.
+
 ## Level 0 · Diagnostic placement
 
 Use this table as a tutor question bank. Begin with D01 and keep the answer and target private. If the learner has already seen an answer, use a fresh situation for the same target. Save the item ID with the exact prompt used. If the previous question taught the form, the next attempt counts as guided practice. Check recognition, explanation, rewriting, and independent production without requiring grammar terminology.

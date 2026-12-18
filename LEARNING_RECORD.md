@@ -3,7 +3,7 @@
 ## Current snapshot
 
 - Initialized 2026-12-14 · Asia/Shanghai
-- Mode Inactive · open session none · paused no
+- Mode Setting · open session none · practice suspended
 - Session start none · thread details for Session 2 saved in SESSION_LOG.md
 - Completed study sessions 2 · XP 45 · pending XP 0
 - Current level 0 of 0–8 · diagnostic placement pending
@@ -32,7 +32,14 @@ One question per turn. Course documents and study records use English. Simple En
 
 ## Diagnostic and current weaknesses
 
-D01 independently incorrect. The learner chose the infinitive after `consider` and asked why. The cause of the choice is unknown. D05 needs a repair. D06–D10 are unattempted. No self-reports of mastery or completed repairs.
+D01 had an incorrect guided repair followed by a successful independent delayed check. D05 needs a repair. D06–D10 are unattempted. No self-reports of mastery.
+
+## Cross-session findings and practice plan
+
+2026-12-18 · Settings baseline from Sessions 1–2. No new attempt. The two independent misses went in opposite directions. No consistent preference for one ending is established.
+
+- B3 · Session 1 D01 and Session 2 guided repair both used an infinitive after `consider`. Session 2 delayed review succeeded independently with “moving”. Improving. At the next eligible integrated check, change the setting and remove the verb cue. Look for independent use of the complete expression for weighing an option. Keep normal review if successful.
+- A2 · Session 2 D05 retained “fixing” in the time rewrite. Session 2 D02 used “sorting” correctly with A1. One independent A2 miss. Resume the saved repair first. In Mission 1.1 contrast the same activity from the two time perspectives. At the next eligible blind check, use a fresh task and look for an independent rewrite that preserves the duration and fits the new frame. If the repair supplies the form, defer independent retrieval to a later session.
 
 ## Active review queue
 
@@ -40,8 +47,8 @@ Keep one row per distinct use. Keep separate evidence for the preposition, the f
 
 | Use and sense | Last session | Reason | Offset | Earliest session | Next task | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| B3 · consider doing, weighing a possible action | 2 | D01 independent form error, delayed review passed | +1 | Effective session 3 | Retrieve the pattern in a later integrated check | Passed delayed review, next due from effective session 3 |
-| A2 · it took someone time to do | 2 | D05 independent form error | +1 | Effective session 3 | Complete the saved repair, then retrieve the pattern independently | Open repair due from effective session 3 |
+| B3 · consider doing, weighing a possible action | 2 | D01 independent form error, delayed review passed | +1 | Effective session 3 | Use a fresh decision context without a verb cue | Passed delayed review, next due from effective session 3 |
+| A2 · it took someone time to do | 2 | D05 independent form error | +1 | Effective session 3 | Saved repair first, then a fresh timed-task rewrite in an eligible blind check | Open repair due from effective session 3 |
 
 ## Evidence by use
 

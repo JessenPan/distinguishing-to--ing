@@ -4,7 +4,7 @@ Append one entry per closed study session. Course design and setting changes do 
 
 ## Entry format
 
-Date and session ID · thread title and ID if available · effective learning count · level and mission · completed tasks · independent evidence · errors and guided repairs · skips and learner preferences observed · XP change and total · promotion status · next review conditions · exact unfinished checkpoint or next mission.
+Date and session ID · thread title and ID if available · effective learning count · level and mission · completed tasks · independent evidence · errors and guided repairs · skips and learner preferences observed · XP change and total · promotion status · cross-session findings with item IDs and counterexamples · lesson adjustment and next independent success criterion · next review conditions · exact unfinished checkpoint or next mission.
 
 ## 2026-12-14 · Session 1
 
